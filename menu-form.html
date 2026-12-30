@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#c8400d">
+  <meta name="description" content="Aplikasi pemesanan makanan dan minuman Kantin Pelangi.">
+  <title>Form Menu · Kantin Pelangi</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8D%9B%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="../css/app.css">
+</head>
+<body data-base="../">
+  <div id="nav"></div>
+  <main class="container narrow">
+    <div class="page-head"><h1 id="judul">Tambah Menu</h1></div>
+    <div id="pesan" class="alert alert-err hidden"></div>
+    <form id="form" class="card" novalidate>
+      <label for="nama">Nama menu *</label>
+      <input id="nama" name="nama" maxlength="60" required>
+      <label for="kategori_id">Kategori *</label>
+      <select id="kategori_id" name="kategori_id" required></select>
+      <label for="harga">Harga (Rp) *</label>
+      <input id="harga" name="harga" type="number" min="1" step="1" inputmode="numeric" required>
+      <label for="status">Status ketersediaan *</label>
+      <select id="status" name="status"><option value="tersedia">Tersedia</option><option value="habis">Habis</option></select>
+      <label for="gambar">Gambar (JPG/PNG, maksimal 2 MB)</label>
+      <img id="preview" class="preview hidden" alt="Pratinjau gambar menu">
+      <input id="gambar" name="gambar" type="file" accept="image/png,image/jpeg">
+      <label id="hapus-wrap" class="hidden" style="font-weight:500;display:flex;gap:8px;align-items:center;margin-top:10px"><input type="checkbox" id="hapus-gambar" style="width:auto"> Hapus gambar saat ini</label>
+      <div style="display:flex;gap:10px;margin-top:22px;flex-wrap:wrap">
+        <button class="btn btn-primary" id="simpan" type="submit">Simpan</button>
+        <a class="btn" href="menu.html">Batal</a>
+      </div>
+    </form>
+  </main>
+  <script src="../js/store.js"></script>
+  <script src="../js/ui.js"></script>
+  <script src="../js/pages/menu-form.js"></script>
+</body>
+</html>

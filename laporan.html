@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#c8400d">
+  <meta name="description" content="Aplikasi pemesanan makanan dan minuman Kantin Pelangi.">
+  <title>Laporan · Kantin Pelangi</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8D%9B%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="../css/app.css">
+</head>
+<body data-base="../">
+  <div id="nav"></div>
+  <main class="container">
+    <div class="page-head"><h1>Rekap &amp; Laporan Penjualan</h1></div>
+    <div id="pesan" class="alert alert-err hidden"></div>
+    <form class="card filter" id="filter">
+      <div><label for="periode">Periode</label>
+        <select id="periode"><option value="harian">Harian</option><option value="mingguan">Mingguan</option><option value="bulanan">Bulanan</option></select></div>
+      <div><label for="tanggal">Tanggal acuan</label><input id="tanggal" type="date" required></div>
+      <button class="btn btn-primary" type="submit">Tampilkan</button>
+    </form>
+    <div id="hasil" class="hidden">
+      <p class="muted" id="label" style="margin:16px 0"></p>
+      <div class="two" style="margin-top:0">
+        <section class="card"><div class="muted small">Total pendapatan</div><div class="stat" id="total"></div></section>
+        <section class="card"><div class="muted small">Jumlah transaksi</div><div class="stat" id="jumlah"></div></section>
+      </div>
+      <div style="display:flex;gap:10px;margin:18px 0 0;flex-wrap:wrap">
+        <button class="btn btn-green" id="pdf" type="button">Unduh PDF</button>
+        <button class="btn btn-blue" id="xlsx" type="button">Unduh Excel (.xlsx)</button>
+      </div>
+      <div class="two">
+        <section class="card"><h2>Menu Terlaris</h2><div id="terlaris"></div></section>
+        <section class="card"><h2>Daftar Transaksi</h2><div id="transaksi"></div></section>
+      </div>
+    </div>
+  </main>
+  <script src="../js/store.js"></script>
+  <script src="../js/ui.js"></script>
+  <script src="../js/pdf.js"></script>
+  <script src="../js/xlsx.js"></script>
+  <script src="../js/pages/laporan.js"></script>
+</body>
+</html>

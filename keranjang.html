@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#c8400d">
+  <meta name="description" content="Aplikasi pemesanan makanan dan minuman Kantin Pelangi.">
+  <title>Keranjang · Kantin Pelangi</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8D%9B%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body data-base="">
+  <div id="nav"></div>
+  <main class="container">
+    <div class="page-head"><h1>Keranjang</h1><p>Periksa pesanan Anda, isi nama pemesan, lalu kirim.</p></div>
+    <div id="pesan" class="alert alert-err hidden"></div>
+    <div class="cart-layout">
+      <div class="table-wrap">
+        <table class="cards" id="tabel">
+          <thead><tr><th>Menu</th><th>Harga</th><th>Jumlah</th><th>Catatan</th><th class="num">Subtotal</th><th><span class="sr-only">Aksi</span></th></tr></thead>
+          <tbody id="isi"></tbody>
+        </table>
+        <div id="kosong" class="empty hidden"><div class="ico">🛒</div><p>Keranjang masih kosong.</p><a class="btn btn-primary" href="index.html">Pilih menu</a></div>
+      </div>
+      <aside class="card summary">
+        <h2>Ringkasan</h2>
+        <div class="total-row"><span>Total</span><span class="val" id="total">Rp 0</span></div>
+        <label for="nama">Nama pemesan *</label>
+        <input id="nama" maxlength="60" autocomplete="name" placeholder="Nama Anda" required>
+        <p class="muted small" style="margin-top:10px">Bayar tunai di kasir setelah pesanan selesai diproses.</p>
+        <button class="btn btn-primary btn-block" id="kirim" type="button">Kirim Pesanan</button>
+        <button class="btn btn-block" id="perbarui" type="button" style="margin-top:8px">Perbarui keranjang</button>
+        <p class="center" style="margin:14px 0 0"><a href="index.html" style="font-weight:600;text-decoration:none">+ Tambah menu</a></p>
+      </aside>
+    </div>
+  </main>
+  <script src="js/store.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/pages/keranjang.js"></script>
+</body>
+</html>

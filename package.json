@@ -1,0 +1,7 @@
+{
+  "name": "kantin-pelangi",
+  "version": "1.0.0",
+  "description": "Aplikasi web pemesanan Kantin Pelangi (HTML, CSS, JavaScript)",
+  "private": true,
+  "scripts": { "test": "node --test" }
+}
